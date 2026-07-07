@@ -13,3 +13,5 @@ C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPI
 C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Infrastructure\obj\Debug\net7.0\refint\SPILSalesOrder.Infrastructure.dll
 C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Infrastructure\obj\Debug\net7.0\SPILSalesOrder.Infrastructure.pdb
 C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Infrastructure\obj\Debug\net7.0\ref\SPILSalesOrder.Infrastructure.dll
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Infrastructure\bin\Debug\net7.0\SPILSalesOrder.Infrastructure.runtimeconfig.json
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Infrastructure\obj\Debug\net7.0\SPILSalesOrder.Infrastructure.genruntimeconfig.cache
