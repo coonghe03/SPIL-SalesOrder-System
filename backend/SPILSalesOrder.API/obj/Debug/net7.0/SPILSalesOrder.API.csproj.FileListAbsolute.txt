@@ -80,3 +80,5 @@ C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPI
 C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.API\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
 C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.API\bin\Debug\net7.0\Mono.TextTemplating.dll
 C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.API\bin\Debug\net7.0\System.CodeDom.dll
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.API\bin\Debug\net7.0\AutoMapper.dll
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.API\bin\Debug\net7.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
