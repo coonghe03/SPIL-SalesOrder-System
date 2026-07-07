@@ -1,0 +1,15 @@
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Application\bin\Debug\net7.0\SPILSalesOrder.Application.deps.json
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Application\bin\Debug\net7.0\SPILSalesOrder.Application.dll
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Application\bin\Debug\net7.0\SPILSalesOrder.Application.pdb
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Application\bin\Debug\net7.0\SPILSalesOrder.Domain.dll
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Application\bin\Debug\net7.0\SPILSalesOrder.Domain.pdb
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Application\obj\Debug\net7.0\SPILSalesOrder.Application.csproj.AssemblyReference.cache
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Application\obj\Debug\net7.0\SPILSalesOrder.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Application\obj\Debug\net7.0\SPILSalesOrder.Application.AssemblyInfoInputs.cache
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Application\obj\Debug\net7.0\SPILSalesOrder.Application.AssemblyInfo.cs
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Application\obj\Debug\net7.0\SPILSalesOrder.Application.csproj.CoreCompileInputs.cache
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Application\obj\Debug\net7.0\SPILSalesOrder.Application.csproj.CopyComplete
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Application\obj\Debug\net7.0\SPILSalesOrder.Application.dll
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Application\obj\Debug\net7.0\refint\SPILSalesOrder.Application.dll
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Application\obj\Debug\net7.0\SPILSalesOrder.Application.pdb
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Application\obj\Debug\net7.0\ref\SPILSalesOrder.Application.dll

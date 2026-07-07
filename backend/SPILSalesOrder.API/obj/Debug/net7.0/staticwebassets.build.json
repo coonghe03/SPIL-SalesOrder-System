@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "ZeSd4r434GxDEP7MLOB3QCXjpcllxdOWPAQOMKLzQSY=",
+  "Source": "SPILSalesOrder.API",
+  "BasePath": "_content/SPILSalesOrder.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,12 @@
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Domain\bin\Debug\net7.0\SPILSalesOrder.Domain.deps.json
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Domain\bin\Debug\net7.0\SPILSalesOrder.Domain.dll
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Domain\bin\Debug\net7.0\SPILSalesOrder.Domain.pdb
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Domain\obj\Debug\net7.0\SPILSalesOrder.Domain.csproj.AssemblyReference.cache
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Domain\obj\Debug\net7.0\SPILSalesOrder.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Domain\obj\Debug\net7.0\SPILSalesOrder.Domain.AssemblyInfoInputs.cache
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Domain\obj\Debug\net7.0\SPILSalesOrder.Domain.AssemblyInfo.cs
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Domain\obj\Debug\net7.0\SPILSalesOrder.Domain.csproj.CoreCompileInputs.cache
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Domain\obj\Debug\net7.0\SPILSalesOrder.Domain.dll
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Domain\obj\Debug\net7.0\refint\SPILSalesOrder.Domain.dll
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Domain\obj\Debug\net7.0\SPILSalesOrder.Domain.pdb
+C:\Users\croos\Desktop\SPIL-SalesOrder-System\SPIL-SalesOrder-System\backend\SPILSalesOrder.Domain\obj\Debug\net7.0\ref\SPILSalesOrder.Domain.dll
